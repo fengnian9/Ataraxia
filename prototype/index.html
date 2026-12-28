@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ataraxia · 知识图谱</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<canvas aria-label="知识图谱，拖动平移，滚轮缩放。也可使用搜索或项目列表导航。"></canvas>
+<header>
+ <button class="logo" onclick="home()" title="全局图谱"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="11" fill="currentColor"/><ellipse cx="20" cy="20" rx="20" ry="7.5" transform="rotate(-34 20 20)" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="31" cy="7" r="3.9" fill="#fd704b" stroke="#faf9f4" stroke-width="1.4"/></svg>Ataraxia<span>知识图谱</span></button>
+ <nav class="float"><button data-icon="graph" onclick="home()" class="on">图谱</button><button data-icon="grid" onclick="projects()">项目</button><button data-icon="layers" onclick="memories()">记忆</button><button onclick="modelPanel()">模型</button></nav>
+ <div class="row"><button class="float find" data-icon="search" onclick="searchAll()"><span>搜索</span><kbd>/</kbd></button><button class="dark" data-icon="plus" onclick="newProject()"><span>新建项目</span></button></div>
+</header>
+<section id="heading"></section>
+<select id="pattern" aria-label="项目节点样式" title="项目节点样式">
+ <option value="tree">分形枝脉</option><option value="dust">粒子星团</option>
+ <option value="ink">极简圆环</option><option value="weave">编织纹样</option>
+</select>
+<div id="tip" hidden></div>
+<aside hidden></aside>
+<footer>
+ <div id="legend" class="row"></div>
+ <div class="float controls">
+  <button data-icon="minus" title="缩小" onclick="zoomBy(.84)"></button><small id="scale"></small>
+  <button data-icon="plus" title="放大" onclick="zoomBy(1.19)"></button>
+  <i></i><button data-icon="focus" title="复位视角" onclick="resetCamera()"></button>
+  <button id="motion"></button>
+ </div>
+ <div class="hint">拖动节点 · 滚轮缩放 <button class="float" onclick="help()" title="操作说明">?</button></div>
+</footer>
+<dialog></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="collections.js"></script>
+<script src="model.js"></script>
+<script src="memory.js"></script>
+<script src="graph.js"></script>
+</body></html>

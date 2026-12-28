@@ -1,0 +1,4 @@
+[workspace]
+members = ["engine", "desktop"]
+resolver = "2"
+default-members = ["engine"]

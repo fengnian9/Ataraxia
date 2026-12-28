@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+~$*
+*.doc
+*.log
+
+/data/
+/deliverables/
+
+/target/
+/desktop/gen/
+/frontend/dist/

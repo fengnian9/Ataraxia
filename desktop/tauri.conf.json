@@ -1,0 +1,26 @@
+{
+  "productName": "Ataraxia",
+  "version": "0.1.0",
+  "identifier": "local.ataraxia.desktop",
+  "build": {
+    "frontendDist": "../frontend/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Ataraxia",
+        "width": 1280,
+        "height": 850,
+        "minWidth": 880,
+        "minHeight": 600,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'self' blob:"
+    }
+  },
+  "bundle": {
+    "active": false
+  }
+}
